@@ -4,9 +4,14 @@
 - 2 cups all-purpose flour
 - 1 3/4 cups granulated sugar
 - 3/4 cup unsweetened cocoa powder
-- ...
+- 2 tsp baking powder
+- 3 large eggs
+- 3/4 cup unsweetened cocoa powder 
+- 1 cup buttermilk
 
 ## Instructions:
 1. Preheat the oven to 350°F (175°C).
 2. In a large bowl, whisk together the flour, sugar, and cocoa powder.
-3. ...
+3. Bake for 30-35 minutes
+4. Pour into greased cake pan
+5. Add eggs one at a time, then vanilla
